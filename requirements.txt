@@ -1,0 +1,3 @@
+# O motor, os testes e a demonstração usam apenas a biblioteca padrão do Python 3.10+.
+# Opcional, só para o provedor de rascunho pela Claude API (--provedor claude):
+# anthropic

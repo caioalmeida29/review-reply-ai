@@ -1,0 +1,5 @@
+loja_id,nome,google_location,delivery_merchant,canal_loja
+LJ01,Unidade Norte,loc-1001,mkt-501,C0DEMOLJ01
+LJ02,Unidade Sul,loc-1002,mkt-502,C0DEMOLJ02
+LJ03,Unidade Centro,loc-1003,mkt-503,C0DEMOLJ03
+LJ04,Unidade Parque,loc-1004,,C0DEMOLJ04

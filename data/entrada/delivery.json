@@ -1,0 +1,9 @@
+[
+  {"merchantId": "mkt-501", "rating": 5, "comment": "Chegou rápido e quentinho, bem embalado.", "customer": {"name": ""}, "createdAt": "2026-12-09T20:10:00-03:00"},
+  {"merchantId": "mkt-502", "rating": 2, "comment": "Não recebi a bebida, veio faltando o refrigerante.", "customer": {"name": "Diego"}, "createdAt": "2026-12-09T21:25:00-03:00"},
+  {"merchantId": "mkt-503", "rating": 3, "comment": "Porção pequena pelo preço.", "customer": {"name": "Bruno"}, "createdAt": "2026-12-10T12:15:00-03:00"},
+  {"merchantId": "mkt-501", "rating": "4.0", "comment": "Gostoso, mas chegou morno.", "customer": {"name": "Camila"}, "createdAt": "2026-12-10T13:02:00-03:00"},
+  {"merchantId": "mkt-502", "rating": 1, "comment": null, "customer": {"name": "Sofia"}, "createdAt": "2026-12-10T19:44:00-03:00"},
+  {"merchantId": "mkt-503", "rating": 5, "comment": "Passei mal depois de comer, mas o sabor era bom.", "customer": {"name": ""}, "createdAt": "2026-12-10T21:30:00-03:00"},
+  {"merchantId": "mkt-501", "rating": 5, "comment": "Chegou rápido e quentinho, bem embalado.", "customer": {"name": "Lucas Andrade"}, "createdAt": "2026-12-09T20:10:00-03:00"}
+]

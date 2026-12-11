@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resposta a Avaliações | fila com IA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="logo">RA</div>
+  <div>
+    <h1>Resposta a Avaliações</h1>
+    <div class="sub" id="sub-marca">Triagem, rascunho com IA e regra de quem decide</div>
+  </div>
+  <span class="selo">demonstração com dados fictícios</span>
+</header>
+
+<nav class="abas" role="tablist">
+  <button class="aba ativa" data-tela="fila" role="tab">Fila</button>
+  <button class="aba" data-tela="indicadores" role="tab">Indicadores</button>
+  <button class="aba" data-tela="ensaio" role="tab">Ensaio</button>
+  <button class="aba" data-tela="regras" role="tab">Como decide</button>
+</nav>
+
+<main class="conteudo">
+
+  <!-- Fila -->
+  <section class="tela ativa" id="tela-fila">
+    <h2>Fila da rodada</h2>
+    <p class="descricao">Avaliações do Google e do marketplace de delivery, já normalizadas, sem repetição e
+      classificadas. Elogio limpo sai sozinho; o resto espera uma pessoa.</p>
+    <div class="contadores" id="contadores"></div>
+    <div class="filtros" id="filtros"></div>
+    <div class="lista" id="lista-fila"></div>
+    <div class="bloco-repetidas" id="repetidas"></div>
+  </section>
+
+  <!-- Indicadores -->
+  <section class="tela" id="tela-indicadores">
+    <h2>Indicadores de resposta</h2>
+    <p class="descricao" id="desc-indicadores"></p>
+    <div class="kpis" id="kpis"></div>
+    <div class="cartao">
+      <h3>Taxa de resposta por mês</h3>
+      <p class="nota-grafico">A linha tracejada marca o início da automação.</p>
+      <div id="grafico-mensal" class="grafico"></div>
+    </div>
+    <div class="cartao">
+      <h3>Por loja</h3>
+      <div class="tabela-rolagem"><table class="tabela" id="tabela-lojas"></table></div>
+    </div>
+  </section>
+
+  <!-- Ensaio -->
+  <section class="tela" id="tela-ensaio">
+    <h2>Ensaio antes de ligar</h2>
+    <p class="descricao">Casos balanceados (os que devem sair sozinhos e os que não devem) com o veredito de uma
+      pessoa como gabarito. Cada caso roda 3 vezes. Para ligar: zero erro crítico, nenhuma decisão instável e
+      pelo menos 80% dos elogios saindo sozinhos.</p>
+    <div class="alternador" id="alternador">
+      <button data-cls="regras" class="ativo">Motor (triagem pelo conteúdo)</button>
+      <button data-cls="ingenuo">Contraprova: só pela estrela</button>
+    </div>
+    <div class="veredito" id="veredito"></div>
+    <div class="kpis" id="kpis-ensaio"></div>
+    <label class="so-div"><input type="checkbox" id="so-divergencias"> mostrar só divergências</label>
+    <div class="tabela-rolagem"><table class="tabela" id="tabela-ensaio"></table></div>
+  </section>
+
+  <!-- Regras -->
+  <section class="tela" id="tela-regras">
+    <h2>Como decide</h2>
+    <p class="descricao">A política mora em código legível, não dentro do prompt. A IA escreve; quem garante o
+      limite é a regra.</p>
+    <ol class="fluxo" id="fluxo"></ol>
+    <div class="cartao">
+      <h3>Quem decide o quê</h3>
+      <div class="tabela-rolagem"><table class="tabela" id="tabela-politica"></table></div>
+    </div>
+    <div class="cartao">
+      <h3>Guia de voz (vira prompt e trava)</h3>
+      <ul class="guia" id="guia"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">Reconstrução demonstrativa com dados 100% fictícios. O que aparece aqui foi decidido pelo
+  motor Python do repositório (<code>python -m reviewreply exportar-app</code>).</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

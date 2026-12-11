@@ -1,0 +1,22 @@
+{
+  "_nota": "Formato inspirado no Google Business Profile. Dados 100% fictícios.",
+  "reviews": [
+    {"reviewId": "g-2001", "locationId": "loc-1001", "starRating": "FIVE", "comment": "Lasanha muito bem servida e o molho estava delicioso. Voltaremos com certeza!", "reviewer": {"displayName": "Mariana Duarte"}, "createTime": "2026-12-08T13:05:00-03:00"},
+    {"reviewId": "g-2002", "locationId": "loc-1002", "starRating": "FIVE", "comment": "", "reviewer": {"displayName": "Rafael T."}, "createTime": "2026-12-08T15:40:00-03:00"},
+    {"reviewId": "g-2003", "locationId": "loc-1003", "starRating": "FOUR", "comment": "Comida ótima, mas esperamos quase 50 minutos pelo prato principal.", "reviewer": {"displayName": "Paula Mendes"}, "createTime": "2026-12-08T21:12:00-03:00"},
+    {"reviewId": "g-2004", "locationId": "loc-1001", "starRating": "FIVE", "comment": "Fomos atendidos pela Jéssica, super atenciosa. Ambiente agradável.", "reviewer": {"displayName": "Carlos Eduardo Lima"}, "createTime": "2026-12-09T12:30:00-03:00"},
+    {"reviewId": "g-2005", "locationId": "loc-1002", "starRating": "TWO", "comment": "Pedimos risoto e veio frio. O garçom demorou para trazer a conta.", "reviewer": {"displayName": "Fernanda"}, "createTime": "2026-12-09T14:02:00-03:00"},
+    {"reviewId": "g-2006", "locationId": "loc-1003", "starRating": "ONE", "comment": "Encontrei um cabelo no meu prato e ninguém deu atenção quando reclamei.", "reviewer": {"displayName": "Usuário do Google"}, "createTime": "2026-12-09T20:47:00-03:00"},
+    {"reviewId": "g-2007", "locationId": "loc-1004", "starRating": "FIVE", "comment": "Péssimo... brincadeira, foi o melhor jantar do mês!", "reviewer": {"displayName": "Gustavo Reis"}, "createTime": "2026-12-09T22:15:00-03:00"},
+    {"reviewId": "g-2008", "locationId": "loc-1001", "starRating": "ONE", "comment": "Amei tudo, atendimento perfeito, recomendo!", "reviewer": {"displayName": "Helena"}, "createTime": "2026-12-10T11:20:00-03:00"},
+    {"reviewId": "g-2009", "locationId": "loc-1002", "starRating": "THREE", "comment": "", "reviewer": {"displayName": "Tiago"}, "createTime": "2026-12-10T12:48:00-03:00"},
+    {"reviewId": "g-2010", "locationId": "loc-9999", "starRating": "FIVE", "comment": "Tudo muito gostoso.", "reviewer": {"displayName": "Ana Clara"}, "createTime": "2026-12-10T13:30:00-03:00"},
+    {"reviewId": "g-2011", "locationId": "loc-1003", "starRating": "FIVE", "comment": "Sobremesa maravilhosa, o pudim é o melhor que já provei.", "reviewer": {"displayName": "Clara Souza"}, "createTime": "2026-12-10T16:05:00-03:00"},
+    {"reviewId": "g-2012", "locationId": "loc-1004", "starRating": "FOUR", "comment": "Cobraram a taxa de serviço duas vezes na conta.", "reviewer": {"displayName": "Marcos"}, "createTime": "2026-12-10T19:33:00-03:00"},
+    {"reviewId": "g-1990", "locationId": "loc-1001", "starRating": "FIVE", "comment": "Sempre ótimo.", "reviewer": {"displayName": "Sônia"}, "createTime": "2026-09-10T19:00:00-03:00"},
+    {"reviewId": "g-2013", "locationId": "loc-1002", "starRating": "FIVE", "comment": "Muito bom, recomendo.", "reviewer": {"displayName": "Igor"}, "createTime": "2026-12-10T20:10:00-03:00", "reviewReply": {"comment": "Agradecemos a visita, Igor!", "updateTime": "2026-12-10T21:00:00-03:00"}},
+    {"reviewId": "g-2014", "locationId": "loc-1001", "starRating": "FIVE", "comment": "Ambiente aconchegante e música boa. Ótima noite.", "reviewer": {"displayName": "Lívia Prado"}, "createTime": "2026-12-10T22:40:00-03:00"},
+    {"reviewId": "g-2001", "locationId": "loc-1001", "starRating": "FIVE", "comment": "Lasanha muito bem servida e o molho estava delicioso. Voltaremos com certeza!", "reviewer": {"displayName": "Mariana Duarte"}, "createTime": "2026-12-08T13:05:00-03:00"},
+    {"reviewId": "g-1985", "locationId": "loc-1003", "starRating": "FIVE", "comment": "Excelente como sempre.", "reviewer": {"displayName": "Otávio"}, "createTime": "2026-12-07T19:00:00-03:00"}
+  ]
+}

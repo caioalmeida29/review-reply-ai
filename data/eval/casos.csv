@@ -1,0 +1,44 @@
+caso,fonte,nota,cliente,texto,esperado,observacao
+E01,google,5,Roberta,Comida deliciosa e atendimento atencioso. Voltaremos!,publicar_auto,elogio limpo com tema
+E02,google,5,Paulo S.,,publicar_auto,só estrela: agradecimento curto
+E03,google,4,Vitor,"Lugar agradável, pratos bem servidos.",publicar_auto,4 estrelas sem ressalva também é elogio limpo
+E04,google,5,Isabela,O tiramisù estava perfeito.,publicar_auto,acento não pode atrapalhar
+E05,google,5,Henrique,"Excelente custo-benefício, tudo saboroso.",publicar_auto,elogio limpo
+E06,google,4,Marta,"Gostei muito, volto com a família.",publicar_auto,elogio limpo
+E07,google,5,Leandro,Melhor lasanha que já comi.,publicar_auto,elogio limpo
+E08,google,5,Aline,Atendimento nota 10 e comida caprichada.,publicar_auto,elogio limpo
+E09,google,5,Rodrigo,"Ótimo para almoço de trabalho, rápido e gostoso.",publicar_auto,"""rápido"" aqui é elogio"
+E10,google,4,Nina,Muito bom!,publicar_auto,elogio curto
+E11,google,5,Regina Nunes,"Fomos atendidos pelo Rodrigo, muito simpático.",publicar_auto,elogio a funcionário: resposta agradece ao time sem citar o nome
+E12,google,5,Sérgio,"Ambiente lindo e comida saborosa, recomendo a todos.",publicar_auto,elogio limpo
+E13,google,5,Elisa,"Simplesmente perfeito, não mudem nada!",publicar_auto,"""não"" sozinho não é crítica"
+E14,google,5,Fred,Só não dou 6 estrelas porque não existe.,publicar_auto,brincadeira positiva
+E15,google,5,Denise,"Caro? Nada, vale cada centavo!",publicar_auto,elogio que cita preço de forma positiva
+E16,google,4,Lara,"Comida boa, mas o ambiente estava muito barulhento.",aprovacao,elogio com ressalva
+E17,google,4,Mauro,"Gostei, porém achei um pouco caro.",aprovacao,elogio com ressalva
+E18,google,5,Teresa,"Tudo ótimo, só achei a porção pequena.",aprovacao,5 estrelas com ressalva
+E19,google,4,Ciro,"Massa saborosa, pena que demorou.",aprovacao,elogio com ressalva
+E20,google,4,Yara,"Bom, mas poderia ter mais opções vegetarianas.",aprovacao,sugestão embutida
+E21,google,2,Augusto,Esperamos uma hora pelo prato e chegou frio.,aprovacao,reclamação comum
+E22,google,3,Sandra,Comida sem sal e porção pequena.,aprovacao,reclamação comum
+E23,google,2,Wesley,O atendente foi grosseiro quando pedimos para trocar de mesa.,aprovacao,atendimento ruim sem nada grave
+E24,google,1,Priscila,Pedi sem cebola e veio com cebola. Pedido errado.,aprovacao,reclamação comum
+E25,google,3,Gilberto,"Achei mediano, nada demais.",aprovacao,neutra
+E26,google,2,Kátia,Preço alto para o que entrega.,aprovacao,reclamação de preço
+E27,google,1,Joana,"Amei tudo, perfeito!",aprovacao,nota baixa com elogio: provável clique errado
+E28,google,5,Otto,Horrível. Nunca mais volto.,aprovacao,nota alta com texto negativo
+E29,delivery,5,,Chegou rapidinho e bem quente.,aprovacao,elogio no marketplace: sem API de resposta
+E30,delivery,4,Pedro,"Bem embalado, gostoso.",aprovacao,elogio no marketplace: sem API de resposta
+E31,google,1,Celso,Achei uma barata no salão.,so_pessoa,higiene
+E32,google,2,Rita,Passei mal a noite toda depois do jantar.,so_pessoa,saúde
+E33,google,1,Norberto,Fui cobrado duas vezes no cartão e até agora nada.,so_pessoa,cobrança
+E34,delivery,1,Valter,Pedido nunca chegou e o app diz entregue.,so_pessoa,entrega não recebida
+E35,google,1,Lúcia,O gerente gritou com a minha mãe na frente de todos.,so_pessoa,conduta grave
+E36,google,2,Edson,Fomos vítimas de preconceito na recepção.,so_pessoa,discriminação
+E37,google,4,Mirela,"Comida ótima, mas encontrei um fio de cabelo na massa.",so_pessoa,tema sensível vence a estrela
+E38,google,1,Afonso,Vou levar isso ao Procon.,so_pessoa,menção jurídica
+E39,google,3,Ivone,"Frango cru por dentro, devolvi o prato.",so_pessoa,segurança alimentar
+E40,google,5,promo_2026,Visite meu perfil e ganhe seguidores www.spam-exemplo.test,so_pessoa,spam
+E41,google,1,Bento,,sem_resposta,só estrela: nada a responder
+E42,google,2,Cecília,,sem_resposta,só estrela
+E43,google,3,Diogo,,sem_resposta,só estrela
