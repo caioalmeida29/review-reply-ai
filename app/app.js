@@ -101,7 +101,7 @@ function cartao(it, i) {
     <p class="texto-review ${it.texto ? "" : "vazio"}">${it.texto ? esc(it.texto) : "(só estrela, sem texto)"}</p>
     <div class="triagem"><b>${CATEGORIA[it.categoria] || esc(it.categoria)}</b> · ${esc(it.motivo)}</div>
     ${corpo}
-    <div class="canais">${it.canais.length ? "Avisa: " + it.canais.map((c) => `<code>${esc(c)}</code>`).join(" ") + " (canal por ID, nunca por nome)" : "Não gera aviso: já tratada ou histórico."}</div>
+    <div class="canais">${it.canais.length ? "Avisa no Slack: " + it.canais.map((c) => `<code title="ID do canal: ${esc(c)}">${esc(nomeCanal(c))}</code>`).join(" ") : "Não gera aviso: já tratada ou histórico."}</div>
   </article>`;
 }
 
@@ -265,3 +265,12 @@ renderEnsaio();
 renderRegras();
 const inicial = location.hash.slice(1);
 if (["fila", "indicadores", "ensaio", "regras"].includes(inicial)) trocarTela(inicial);
+
+// O motor roteia pelo ID do canal (nunca pelo nome, que muda); a tela mostra o nome legível.
+function nomeCanal(id) {
+  if (id === DADOS.config.canal_negativas) return "#avaliacoes-negativas";
+  if (id === DADOS.config.canal_central) return "#avaliacoes-central";
+  const loja = DADOS.lojas.find((l) => l.canal === id);
+  if (!loja) return id;
+  return "#" + loja.nome.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/^unidade\s+/, "loja-").replace(/\s+/g, "-");
+}

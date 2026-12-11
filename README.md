@@ -1,5 +1,7 @@
 # Resposta a avaliações com IA, com regra de quem decide
 
+[![testes](https://github.com/caioalmeida29/review-reply-ai/actions/workflows/testes.yml/badge.svg)](https://github.com/caioalmeida29/review-reply-ai/actions/workflows/testes.yml)
+
 Automação que lê as avaliações de clientes de várias lojas (Google e marketplace
 de delivery), separa o que é elogio do que é reclamação, rascunha a resposta na
 voz da marca e decide quem publica: o elogio limpo sai sozinho, o resto espera
