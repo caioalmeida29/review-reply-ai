@@ -31,6 +31,24 @@ class TestVoz(unittest.TestCase):
             problemas = " ".join(checar_resposta(texto, r))
             self.assertIn(esperado, problemas, texto)
 
+    def test_so_nota_nao_responde_texto_que_nao_existe(self):
+        sem_texto = rev(nota=5, texto="", cliente="Rafael")
+        com_texto = rev(nota=5, texto="Tudo ótimo.", cliente="Rafael")
+        for resposta in ["Rafael, que bom ler isso! Volte sempre.",
+                         "Obrigado pelo comentário, Rafael.",
+                         "Adoramos o que você escreveu."]:
+            self.assertIn("texto que o cliente não escreveu",
+                          " ".join(checar_resposta(resposta, sem_texto)), resposta)
+        self.assertEqual(checar_resposta("Rafael, que bom ler isso! Volte sempre.", com_texto), [])
+
+    def test_gerador_offline_so_nota_agradece_a_nota(self):
+        p = ProvedorRegras()
+        for i, nome in enumerate(["Rafael", "Ana", "", "Cliente 123", "Bia", "Otávio", "Lu", "Sônia"]):
+            for nota in (4, 5):
+                r = rev(nota=nota, texto="", cliente=nome, id_origem=f"g-{i}-{nota}")
+                rasc = p.rascunhar(r, classificar(r))
+                self.assertEqual(checar_resposta(rasc.texto, r), [], rasc.texto)
+
     def test_extrai_nome_de_funcionario(self):
         self.assertEqual(nomes_de_funcionario("Fomos atendidos pelo Rodrigo, muito bom."), ["Rodrigo"])
         self.assertEqual(nomes_de_funcionario("Gostei pela comida."), [])

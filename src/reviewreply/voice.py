@@ -35,6 +35,7 @@ class GuiaVoz:
         "Em reclamação: reconheça o ponto, diga que foi levado à gerência da unidade e convide a voltar. "
         "Não discuta, não explique demais, não culpe o cliente.",
         "Diga 'avaliação', não 'review'. Emoji no máximo um, e só em elogio.",
+        "Avaliação só com estrelas, sem texto: agradeça a nota. Não comente um texto que não existe.",
     ))
 
 
@@ -43,7 +44,11 @@ GUIA_PADRAO = GuiaVoz()
 TRAVESSAO = chr(0x2014)
 MEIA_RISCA = " " + chr(0x2013) + " "
 
-_GATILHOS_FUNCIONARIO = r"(?:garcom|garconete|atendente|gerente|entregador|pel[oa]|com [oa])"
+# Avaliação só com estrelas não tem o que "ler": a resposta não pode fingir que tem.
+_FALA_DE_TEXTO = (r"\b(?:ler|lemos|leu|lendo|comentario|comentarios|relato|palavras|"
+                  r"o que (?:voce )?(?:escreveu|disse|contou)|mensagem)\b")
+
+_GATILHOS_FUNCIONARIO =r"(?:garcom|garconete|atendente|gerente|entregador|pel[oa]|com [oa])"
 
 
 def nomes_de_funcionario(texto_review: str) -> list:
@@ -83,6 +88,9 @@ def checar_resposta(texto: str, review: Review, guia: GuiaVoz = GUIA_PADRAO) -> 
         problemas.append("ficou marcador de modelo no texto")
     if re.search(r"(atenciosamente|^equipe |\n\s*equipe )", t):
         problemas.append("tem assinatura")
+
+    if not (review.texto or "").strip() and re.search(_FALA_DE_TEXTO, t):
+        problemas.append("fala de um texto que o cliente não escreveu (avaliação só com nota)")
 
     partes_nome = (review.cliente or "").split()
     for sobrenome in partes_nome[1:]:

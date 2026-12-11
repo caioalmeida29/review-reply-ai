@@ -63,6 +63,19 @@ ABERTURAS_ELOGIO = [
     "Ficamos muito felizes com a sua avaliação.",
     "Agradecemos o carinho.",
 ]
+# Só estrelas, sem texto: agradece a nota, sem comentar o que a pessoa não escreveu.
+ABERTURAS_SO_NOTA_NOME = [
+    "{n}, agradecemos a sua nota.",
+    "Agradecemos a avaliação, {n}.",
+    "{n}, ficamos muito felizes com a sua nota.",
+    "Agradecemos a visita e a nota, {n}.",
+]
+ABERTURAS_SO_NOTA = [
+    "Agradecemos a sua nota.",
+    "Agradecemos a avaliação.",
+    "Ficamos muito felizes com a sua nota.",
+    "Agradecemos a visita e a nota.",
+]
 FRASE_TEMA_ELOGIO = {
     "comida": "Saber que a comida agradou é o melhor retorno para a cozinha.",
     "atendimento": "Vamos repassar o elogio ao time do atendimento.",
@@ -111,6 +124,10 @@ class ProvedorRegras:
         semente = f"{r.fonte}|{r.id_origem}|{r.criado_em}|{r.texto}"
         n = primeiro_nome(r.cliente)
         fecho = _escolher(FECHAMENTOS, semente, "f")
+
+        if c.categoria == ELOGIO_LIMPO and not (r.texto or "").strip():
+            abertura = _escolher(ABERTURAS_SO_NOTA_NOME if n else ABERTURAS_SO_NOTA, semente, "a").format(n=n)
+            return Rascunho(f"{abertura} {fecho}", self.nome)
 
         if c.categoria == ELOGIO_LIMPO:
             abertura = _escolher(ABERTURAS_ELOGIO_NOME if n else ABERTURAS_ELOGIO, semente, "a").format(n=n)

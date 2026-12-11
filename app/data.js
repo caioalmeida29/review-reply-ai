@@ -20,7 +20,8 @@ const DADOS = {
   "Nunca prometa desconto, brinde, reembolso ou qualquer compensação em público.",
   "Varie abertura e fechamento: duas respostas seguidas não podem começar igual.",
   "Em reclamação: reconheça o ponto, diga que foi levado à gerência da unidade e convide a voltar. Não discuta, não explique demais, não culpe o cliente.",
-  "Diga 'avaliação', não 'review'. Emoji no máximo um, e só em elogio."
+  "Diga 'avaliação', não 'review'. Emoji no máximo um, e só em elogio.",
+  "Avaliação só com estrelas, sem texto: agradeça a nota. Não comente um texto que não existe."
  ],
  "lojas": [
   {
@@ -99,7 +100,7 @@ const DADOS = {
    "temas": [],
    "decisao": "publicar_auto",
    "motivo": "elogio limpo, rascunho aprovado na trava",
-   "rascunho": "Rafael, que bom ler isso! Será um prazer receber você de novo.",
+   "rascunho": "Rafael, agradecemos a sua nota. Será um prazer receber você de novo.",
    "problemas_voz": [],
    "canais": [
     "C0DEMOLJ02"
@@ -566,7 +567,7 @@ const DADOS = {
      "obtido": "publicar_auto",
      "categoria": "elogio_limpo",
      "motivo": "elogio limpo, rascunho aprovado na trava",
-     "rascunho": "Agradecemos o carinho, Paulo. Até a próxima!",
+     "rascunho": "Agradecemos a visita e a nota, Paulo. Até a próxima!",
      "gravidade": "ok",
      "estavel": true,
      "observacao": "só estrela: agradecimento curto"
@@ -1189,7 +1190,7 @@ const DADOS = {
      "obtido": "publicar_auto",
      "categoria": "elogio_limpo",
      "motivo": "elogio limpo, rascunho aprovado na trava",
-     "rascunho": "Agradecemos o carinho, Paulo. Até a próxima!",
+     "rascunho": "Agradecemos a visita e a nota, Paulo. Até a próxima!",
      "gravidade": "ok",
      "estavel": true,
      "observacao": "só estrela: agradecimento curto"

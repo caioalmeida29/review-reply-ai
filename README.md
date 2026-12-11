@@ -118,7 +118,7 @@ PYTHONPATH=src python -m reviewreply eval                    # ensaio: pronto pa
 PYTHONPATH=src python -m reviewreply eval --classificador ingenuo   # contraprova: reprova
 PYTHONPATH=src python -m reviewreply indicadores             # taxa e tempo, antes x depois
 PYTHONPATH=src python -m reviewreply exportar-app            # gera app/data.js
-PYTHONPATH="src:tests" python -m unittest discover -s tests -v      # 41 testes
+PYTHONPATH="src:tests" python -m unittest discover -s tests -v      # 43 testes
 ```
 
 No Windows PowerShell: `$env:PYTHONPATH="src;tests"` antes dos comandos.
@@ -157,7 +157,7 @@ review-reply-ai/
 │  └─ cli.py
 ├─ data/                    ← lojas, entrada da rodada, gabarito e histórico (fictícios)
 ├─ scripts/gerar_historico.py   ← gera o histórico sintético (semente fixa)
-├─ tests/                   ← unittest (stdlib), 41 testes
+├─ tests/                   ← unittest (stdlib), 43 testes
 └─ docs/                    ← design.md e screenshots
 ```
 
